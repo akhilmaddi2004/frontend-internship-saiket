@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f418;
+    padding: 20px;
+}
+
+.todo-container {
+    max-width: 500px;
+    margin: auto;
+    background: #71afde;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 8px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: rgb(80, 116, 134);
+}
+
+.task-actions button {
+    margin-left: 5px;
+}
